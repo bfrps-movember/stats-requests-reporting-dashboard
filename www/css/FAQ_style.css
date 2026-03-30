@@ -1,0 +1,72 @@
+/* FAQ Module Styling */
+
+.faq-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.metadata-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.metadata-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.metadata-badge {
+  display: inline-block;
+  background-color: #f0f0f0;
+  color: #333;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  border: 1px solid #ddd;
+}
+
+.faq-date {
+  color: #999;
+  font-size: 0.85rem;
+  margin-right: 0.5rem;
+}
+
+.read-more-section {
+  margin-top: 1rem;
+}
+
+.btn-outline-primary {
+  border-color: #00a65a;
+  color: #00a65a;
+}
+
+.btn-outline-primary:hover {
+  background-color: #00a65a;
+  border-color: #00a65a;
+  color: white;
+}
+
+.faq-reference {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+  font-size: 0.85rem;
+}
+
+.accordion-button {
+  padding: 1rem;
+  font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #f8f9fa;
+  color: #000;
+}
+
+.accordion-body {
+  padding: 1rem;
+}
